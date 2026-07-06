@@ -15,6 +15,12 @@ A fast console tool that extracts **total amounts** (incl. VAT) from batches of 
 
 ## Usage
 
+### Web
+
+Visit [EvInvoice](https://evinvoice.online/). The data will not leave your client device.
+
+### Console
+
 Run the tool by passing the directory in which the invoices are located (default downloaded Tesla .ZIP file or unpacked .PDF files):
 
 ### Windows
