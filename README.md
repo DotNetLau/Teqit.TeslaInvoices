@@ -1,4 +1,4 @@
-# Teqit.TeslaInvoices – Tesla PDF invoice parser for .NET
+# Teqit.EvInvoices – Tesla PDF invoice parser for .NET
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
